@@ -5,7 +5,7 @@
       "id": "choi-server",
       "name": "최르 서버",
       "description": "최르 서버 Minecraft 서버",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "address": "choirserver.duckdns.org:25565",
       "minecraftVersion": "1.21.1",
       "javaOptions": {
@@ -114,6 +114,17 @@
             "size": 267864,
             "MD5": "f50a7b37d424a1f43529d46e74cdefbb",
             "url": "https://www.cursemaven.com/curse/maven/radical-cobblemon-trainers-api-1152792/9149488/radical-cobblemon-trainers-api-1152792-9149488.jar"
+          }
+        },
+        {
+          "id": "f4xizzz:greatnpc:1.0.1",
+          "name": "Great Cobblemon NPCs 1.0.1 for Fabric 1.21.1",
+          "type": "FabricMod",
+          "description": "In-game editor for custom Cobblemon NPCs, trainer battles, shops, and dialogue.",
+          "artifact": {
+            "size": 16585638,
+            "MD5": "912b21ee63d270d5119894f29a4ee681",
+            "url": "https://raw.githubusercontent.com/choignar0568-cmyk/choi-server-files/main/greatnpc-1.0.1.jar"
           }
         },
         {
