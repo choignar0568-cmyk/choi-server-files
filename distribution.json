@@ -8,6 +8,11 @@
       "version": "1.0.0",
       "address": "choirserver.duckdns.org:25565",
       "minecraftVersion": "1.21.1",
+      "javaOptions": {
+        "supported": ">=21 <22",
+        "suggestedMajor": 21,
+        "distribution": "TEMURIN"
+      },
       "mainServer": true,
       "autoconnect": true,
       "modules": [
