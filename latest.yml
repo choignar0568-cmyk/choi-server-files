@@ -1,0 +1,8 @@
+version: 2.2.6
+files:
+  - url: https://github.com/choignar0568-cmyk/choi-server-files/releases/download/v2.2.6/%EC%B5%9C%EB%A5%B4%20%EC%84%9C%EB%B2%84-setup-2.2.6.exe
+    sha512: JaCMzdcv/hnT8jf2HKU07Qgve0C8Tm2A57HFELIobacxucgJeQCeCJt0U7X1wkeE8P7pjegHSYImq/bUhbp1eQ==
+    size: 120694052
+path: https://github.com/choignar0568-cmyk/choi-server-files/releases/download/v2.2.6/%EC%B5%9C%EB%A5%B4%20%EC%84%9C%EB%B2%84-setup-2.2.6.exe
+sha512: JaCMzdcv/hnT8jf2HKU07Qgve0C8Tm2A57HFELIobacxucgJeQCeCJt0U7X1wkeE8P7pjegHSYImq/bUhbp1eQ==
+releaseDate: '2026-12-06T09:44:33.850Z'
