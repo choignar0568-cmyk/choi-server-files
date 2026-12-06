@@ -5,7 +5,7 @@
       "id": "choi-server",
       "name": "최르 서버",
       "description": "최르 서버 Minecraft 서버",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "address": "choirserver.duckdns.org:25565",
       "minecraftVersion": "1.21.1",
       "javaOptions": {
@@ -117,6 +117,17 @@
           }
         },
         {
+          "id": "maven.modrinth:Ha28R6CL:SKW1BTL3",
+          "name": "Fabric Language Kotlin 1.14.2+kotlin.2.4.21",
+          "type": "FabricMod",
+          "description": "Kotlin runtime required by Great Cobblemon NPCs.",
+          "artifact": {
+            "size": 8142878,
+            "MD5": "08b201c7d0e80ba7a3d77cca0b2d3d3f",
+            "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+          }
+        },
+        {
           "id": "f4xizzz:greatnpc:1.0.1",
           "name": "Great Cobblemon NPCs 1.0.1 for Fabric 1.21.1",
           "type": "FabricMod",
@@ -128,13 +139,14 @@
           }
         },
         {
-          "id": "curse.maven:rctmod-1009534:8951163",
-          "name": "Radical Cobblemon Trainers 0.19.2-beta for Fabric 1.21.1",
+          "id": "maven.modrinth:Mce9ff2J:GqeEtHvX",
+          "name": "CobblemonEditor 1.2.8 for Fabric 1.21.1",
           "type": "FabricMod",
+          "description": "In-game GUI editor for Cobblemon Pok?mon and trainer teams.",
           "artifact": {
-            "size": 6807725,
-            "MD5": "44429efa6748ac041c85ac30a06bfd4e",
-            "url": "https://www.cursemaven.com/curse/maven/rctmod-1009534/8951163/rctmod-1009534-8951163.jar"
+            "size": 432427,
+            "MD5": "4ae241c980bb9ba9ec5f7d7d51f45e30",
+            "url": "https://raw.githubusercontent.com/choignar0568-cmyk/choi-server-files/main/cobblemoneditor-fabric-1.2.8.jar"
           }
         },
         {
